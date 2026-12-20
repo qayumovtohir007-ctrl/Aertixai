@@ -1,0 +1,6 @@
+{
+  "name": "AERTIX AI",
+  "description": "One Intelligence. Unlimited Possibilities. A unified SaaS workspace combining AI Chat, Code Assistant, Image Studio, Translator, Document Assistant, and Education Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

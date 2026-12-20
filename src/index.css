@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-aertix-primary: #7865FF;
+  --color-aertix-primary-hover: #6752F5;
+  --color-aertix-accent: #23C8E8;
+  --color-aertix-dark-bg: #090B14;
+  --color-aertix-dark-sidebar: #101525;
+  --color-aertix-dark-card: #151C2E;
+  --color-aertix-dark-elevated: #1B243B;
+  --color-aertix-dark-border: rgba(245, 246, 255, 0.08);
+  --color-aertix-dark-text: #F5F6FF;
+  --color-aertix-dark-muted: #929BB2;
+}
+
+:root {
+  --bg-canvas: #F5F7FC;
+  --bg-sidebar: #ECEFF8;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F1F4FA;
+  --border-subtle: rgba(15, 20, 38, 0.09);
+  --text-primary: #0D1120;
+  --text-secondary: #535D78;
+  --text-tertiary: #6C7691;
+  --accent-primary: #6752F5;
+  --accent-cyan: #0891B2;
+  color-scheme: light;
+}
+
+.dark {
+  --bg-canvas: #090B14;
+  --bg-sidebar: #101525;
+  --bg-card: #151C2E;
+  --bg-elevated: #1B243A;
+  --border-subtle: rgba(245, 246, 255, 0.085);
+  --text-primary: #F5F6FF;
+  --text-secondary: #929BB2;
+  --text-tertiary: #6F7A95;
+  --accent-primary: #7865FF;
+  --accent-cyan: #23C8E8;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Refined custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(146, 155, 178, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(146, 155, 178, 0.45);
+}
+
+/* Subtle glass utility for elevated overlays */
+.aertix-glass {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
